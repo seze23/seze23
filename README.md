@@ -2,22 +2,17 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=80&section=header&animation=twinkling)
 
-## 👋 About Me
-
 Hi, I'm Syd. I study computational neuroscience at Barnard College of Columbia University, advised by [Prof. Gabrielle Gutierrez](https://gabriellejgutierrez.com/). I work on what complex behavior reveals about the structure of intelligence, and on building systems that have to act without observing everything.
 
-* 📚 B.A. in **Computational Neuroscience & Behavior**, Barnard College of Columbia University. Minor in Mathematical Sciences; concentration in Intersectional Science & Technology Studies.
-* 🎓 Supported by the **Gentile Family Scholarship** (full tuition) and New York State's **Collegiate Science & Technology Entrance Program**.
+* B.A. in **Computational Neuroscience & Behavior**, Barnard College of Columbia University. Minor in Mathematical Sciences; concentration in Intersectional Science & Technology Studies.
 * 🔬 Research at Carnegie Mellon's Neuroscience Institute, Mount Sinai's Center for Computational Psychiatry (Icahn School of Medicine), and Columbia's Zuckerman Institute.
-* ☑ Eze, S., Brea-Guerrero, A., Ferland, J.M. Sex-stratified MAP estimation reveals bimodal risky choice acquisition trajectories in the Rat Gambling Task. [Society for Neuroscience 2026](https://www.sfn.org/meetings/neuroscience-2026), Poster Abstract.
+* ☑ Eze, S., Brea-Guerrero, A., Ferland, J.M. Sex-stratified MAP estimation reveals bimodal risky choice acquisition trajectories in the Rat Gambling Task. Society for Neuroscience 2026 Poster Abstract.
 * ☑ Maher, A., Shanker, A., Young, M.M., **Eze, S.**, Ahmed, A., Nijjer, K. MultiAbRank: Benchmarking De Novo Antibody Design Under Multi-Objective Constraints. ICML 2026 Structured Data for Health Workshop.
 * To be continued...
 
 ---
 
-## 🧠 What I work on
-
-**Estimation under partial observation.** Something has to build a usable estimate of a world it cannot see directly, and then commit to acting on it.
+## What I work on
 
 * [**MotorMetamersuPNC**](https://github.com/seze23/MotorMetamersuPNC)
 * [**Relay**](https://github.com/seze23/YC-Medplum-Hack) - Autonomous patient operations for outpatient PT clinics, built in 7 hours at Medplum x YC.
