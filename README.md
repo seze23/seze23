@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=80&section=header&animation=twinkling)
 
-Hi, I'm Syd. I study computational neuroscience at Barnard College of Columbia University, advised by [Prof. Gabrielle Gutierrez](https://gabriellejgutierrez.com/). I work on what complex behavior reveals about the structure of intelligence, and on building systems that have to act without observing everything.
+Hi, I'm Syd. I study computational neuroscience at Barnard College of Columbia University, advised by [Prof. Gabrielle Gutierrez](https://gabriellejgutierrez.com/). I work on what complex behavior reveals about the structure of intelligence.
 
 * B.A. in **Computational Neuroscience & Behavior**, Barnard College of Columbia University. Minor in Mathematical Sciences; concentration in Intersectional Science & Technology Studies.
 * 🔬 Research at Carnegie Mellon's Neuroscience Institute, Mount Sinai's Center for Computational Psychiatry (Icahn School of Medicine), and Columbia's Zuckerman Institute.
